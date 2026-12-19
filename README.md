@@ -1,126 +1,98 @@
+<div align="center">
 
-<!-- ================= HEADER ================= -->
+<!-- BANNER (Welcome line permanent) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=200&section=header&text=Welcome%20to%20My%20GitHub&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=BS%20COMPUTER%20SCIENCE%20%7C%20CYBER%20SECURITY%20%26%20ROBOTICS&descSize=15&descAlignY=58" width="100%"/>
 
-<p align="center">
-  <img src="banner.png" width="100%" alt="Sawera Muneer Coding Banner"/>
-</p>
+<!-- TYPING ANIMATION -->
+<a href="https://github.com/YOUR_USERNAME">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&repeat=true&width=650&height=50&lines=Hi!+I+am+Sawera+Muneer+%F0%9F%91%8B;BS+Computer+Science+Student+%F0%9F%8E%93;Interested+in+Hacking+%26+Robotics+%F0%9F%A4%96;Currently+focusing+on+OOP+%F0%9F%92%BB" alt="Typing SVG"/>
+</a>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=D99A45&center=true&vCenter=true&width=650&height=55&lines=Hello%2C+I+am+Sawera+Muneer;BS+Computer+Science+Student;Exploring+Cybersecurity+%26+Robotics;Currently+Learning+Object+Oriented+Programming" />
-</p>
+<br/>
 
-<p align="center">
-  <b>Dream Big | Think Logically | Build Creatively</b>
-</p>
+**Computer Science Student | Cyber Security & Robotics Enthusiast**
 
----
+I love learning how systems work, how they break, and how to build them better.
 
-## 🤎 ABOUT ME
+[Portfolio](https://YOUR_PORTFOLIO_LINK) · [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) · [Email](mailto:YOUR_EMAIL@gmail.com)
 
-Hello! I'm **Sawera Muneer**, a Computer Science student.
-
-- 🎓 Studying BS Computer Science.
-- 💻 Learning programming through practical projects.
-- 🧠 Interested in problem-solving and software development.
-- 🤖 Fascinated by Robotics and Artificial Intelligence.
-- 🔐 Interested in Cybersecurity and Ethical Hacking.
+</div>
 
 ---
 
-## 🛠️ TECHNOLOGIES & TOOLS
+## About
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,git,github,linux,arduino&theme=dark" />
-</p>
+I'm a BS Computer Science student, interested in ethical hacking, cyber security and robotics.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Coffee_Brown-5C3825?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Golden_Amber-D99A45?style=for-the-badge"/>
-</p>
+Currently working on strengthening my programming fundamentals, with a main focus on object-oriented programming (OOP).
 
----
+## Tech Stack
 
-## 🎯 CURRENT LEARNING
+<img src="https://img.shields.io/badge/C++-0d1117?style=flat-square&logo=cplusplus&logoColor=a78bfa"/>
+<img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=a78bfa"/>
+<img src="https://img.shields.io/badge/Java-0d1117?style=flat-square&logo=openjdk&logoColor=a78bfa"/>
+<img src="https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=a78bfa"/>
+<img src="https://img.shields.io/badge/Kali_Linux-0d1117?style=flat-square&logo=kalilinux&logoColor=a78bfa"/>
+<img src="https://img.shields.io/badge/Arduino-0d1117?style=flat-square&logo=arduino&logoColor=a78bfa"/>
+<img src="https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=a78bfa"/>
+<img src="https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=a78bfa"/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Object_Oriented_Programming-OOP-D99A45?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-</p>
+## Interests
 
-- C++ Programming
-- Classes and Objects
-- Constructors and Destructors
-- Inheritance and Polymorphism
-- Problem Solving
+| 🔐 Ethical Hacking | 🤖 Robotics | 🧠 OOP |
+|---|---|---|
+| Learning security basics, networking and Linux tools | Exploring Arduino and sensors-based projects | Classes, objects, inheritance, polymorphism |
 
----
+## Selected Projects
 
-## 🚀 MY PROJECTS & LEARNING JOURNEY
+### 01. Project Name — Short Title
 
-### 01. C Programming Journey
-Core C programming implementations and logic exercises.
+One or two lines describing what this project does and what you learned from it.
 
-[Explore Repository →](https://github.com/0x08s/-The-Epic-C-Language-Journey-)
+`C++` `OOP`
 
-### 02. Object-Oriented Programming in C++
-
-Learning and practicing OOP concepts through practical examples.
-
-[Explore Repository →](https://github.com/0x08s/Object-Oriented-Programming-CPP)
-
-### 03. My HTML Journey
-
-Exploring HTML and building web development fundamentals.
-
-[Explore Repository →](https://github.com/0x08s/My-HTML-Journey)
-
-### 04. Modern Web Development
-
-Learning HTML5, CSS3 and JavaScript.
-
-[Explore Repository →](https://github.com/0x08s/-Modern-Web-Development)
-
-### 05. Web Projects
-
-A collection of my web development practice projects.
-
-[Explore Repository →](https://github.com/0x08s/Web_Projects)
+[View Project ↗](https://github.com/YOUR_USERNAME/PROJECT_REPO)
 
 ---
 
-## 📊 GITHUB OVERVIEW
+### 02. Project Name — Short Title
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=0x08s&show_icons=true&hide_border=true&bg_color=1C100B&title_color=D99A45&text_color=F5E6CC&icon_color=D99A45" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0x08s&layout=compact&hide_border=true&bg_color=1C100B&title_color=D99A45&text_color=F5E6CC" />
-</p>
+One or two lines describing what this project does and what you learned from it.
 
-<p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=0x08s&theme=dark&hide_border=true&background=1C100B&ring=D99A45&fire=D99A45&currStreakLabel=F5E6CC" />
-</p>
+`Python` `Security`
+
+[View Project ↗](https://github.com/YOUR_USERNAME/PROJECT_REPO)
 
 ---
 
-## 🌐 LET'S CONNECT
+### 03. Project Name — Short Title
 
-<p align="center">
-  <a href="https://github.com/0x08s">
-    <img src="https://img.shields.io/badge/GitHub-My_Profile-5C3825?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://linkedin.com/in/sawera-muneer-9369353a1">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-D99A45?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
+One or two lines describing what this project does and what you learned from it.
+
+`Arduino` `Robotics`
+
+[View Project ↗](https://github.com/YOUR_USERNAME/PROJECT_REPO)
 
 ---
 
-<p align="center">
-  <b>🤎 Learning Today, Creating Tomorrow.</b>
-  <br/>
-  <i>Every line of code is another step forward.</i>
-</p>
+## GitHub Overview
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1C100B,50:5C3825,100:D99A45&height=100&section=footer"/>
-</p>
+<div align="center">
 
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" height="165"/>
+
+</div>
+
+---
+
+<div align="center">
+
+[Portfolio](https://YOUR_PORTFOLIO_LINK) · [GitHub](https://github.com/YOUR_USERNAME) · [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN)
+
+*Learning through building.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=100&section=footer" width="100%"/>
+
+</div>
 
