@@ -1,98 +1,180 @@
-<div align="center">
 
-<!-- BANNER (Welcome line permanent) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=200&section=header&text=Welcome%20to%20My%20GitHub&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=BS%20COMPUTER%20SCIENCE%20%7C%20CYBER%20SECURITY%20%26%20ROBOTICS&descSize=15&descAlignY=58" width="100%"/>
+<!-- =============== LUXURY BRONZE HEADER =============== -->
 
-<!-- TYPING ANIMATION -->
-<a href="https://github.com/YOUR_USERNAME">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&repeat=true&width=650&height=50&lines=Hi!+I+am+Sawera+Muneer+%F0%9F%91%8B;BS+Computer+Science+Student+%F0%9F%8E%93;Interested+in+Hacking+%26+Robotics+%F0%9F%A4%96;Currently+focusing+on+OOP+%F0%9F%92%BB" alt="Typing SVG"/>
-</a>
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:100D0A,45:38251B,100:A66A3F&height=210&section=header&text=SAWERA%20MUNEER&fontSize=48&fontColor=F1DFCB&fontAlignY=43&desc=COMPUTER%20SCIENCE%20%7C%20CODE%20%7C%20ROBOTICS&descSize=14&descAlignY=68&animation=fadeIn" />
+</p>
 
-<br/>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=22&duration=2500&pause=1000&color=CD9A70&center=true&vCenter=true&width=650&height=55&lines=Hello%2C+I+am+Sawera+Muneer;BS+Computer+Science+Student;Exploring+Cybersecurity+%26+Robotics;Currently+Learning+Object+Oriented+Programming" />
+</p>
 
-**Computer Science Student | Cyber Security & Robotics Enthusiast**
+<p align="center">
+  <i>Building knowledge, one line of code at a time.</i>
+</p>
 
-I love learning how systems work, how they break, and how to build them better.
-
-[Portfolio](https://YOUR_PORTFOLIO_LINK) · [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) · [Email](mailto:YOUR_EMAIL@gmail.com)
-
-</div>
-
----
-
-## About
-
-I'm a BS Computer Science student, interested in ethical hacking, cyber security and robotics.
-
-Currently working on strengthening my programming fundamentals, with a main focus on object-oriented programming (OOP).
-
-## Tech Stack
-
-<img src="https://img.shields.io/badge/C++-0d1117?style=flat-square&logo=cplusplus&logoColor=a78bfa"/>
-<img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=a78bfa"/>
-<img src="https://img.shields.io/badge/Java-0d1117?style=flat-square&logo=openjdk&logoColor=a78bfa"/>
-<img src="https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=a78bfa"/>
-<img src="https://img.shields.io/badge/Kali_Linux-0d1117?style=flat-square&logo=kalilinux&logoColor=a78bfa"/>
-<img src="https://img.shields.io/badge/Arduino-0d1117?style=flat-square&logo=arduino&logoColor=a78bfa"/>
-<img src="https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=a78bfa"/>
-<img src="https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=a78bfa"/>
-
-## Interests
-
-| 🔐 Ethical Hacking | 🤖 Robotics | 🧠 OOP |
-|---|---|---|
-| Learning security basics, networking and Linux tools | Exploring Arduino and sensors-based projects | Classes, objects, inheritance, polymorphism |
-
-## Selected Projects
-
-### 01. Project Name — Short Title
-
-One or two lines describing what this project does and what you learned from it.
-
-`C++` `OOP`
-
-[View Project ↗](https://github.com/YOUR_USERNAME/PROJECT_REPO)
+<p align="center">
+  <img src="https://img.shields.io/badge/FOCUS-Programming-A66A3F?style=flat-square"/>
+  <img src="https://img.shields.io/badge/INTEREST-Robotics-38251B?style=flat-square"/>
+  <img src="https://img.shields.io/badge/LEARNING-OOP-CD9A70?style=flat-square"/>
+</p>
 
 ---
 
-### 02. Project Name — Short Title
+## 01 / ABOUT ME
 
-One or two lines describing what this project does and what you learned from it.
+Hello! I'm **Sawera Muneer**, a BS Computer Science student from Pakistan.
 
-`Python` `Security`
+I'm exploring the world of programming, software development and technology.
 
-[View Project ↗](https://github.com/YOUR_USERNAME/PROJECT_REPO)
-
----
-
-### 03. Project Name — Short Title
-
-One or two lines describing what this project does and what you learned from it.
-
-`Arduino` `Robotics`
-
-[View Project ↗](https://github.com/YOUR_USERNAME/PROJECT_REPO)
+- 🎓 BS Computer Science Student
+- 💻 Learning C and C++ programming.
+- 🧩 Currently focusing on Object-Oriented Programming.
+- 🤖 Interested in Robotics and Artificial Intelligence.
+- 🔐 Exploring Cybersecurity and Ethical Hacking.
+- 🌱 Always learning and improving my technical knowledge.
 
 ---
 
-## GitHub Overview
+## 02 / TECHNOLOGIES & TOOLS
 
-<div align="center">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,html,css,git,github,linux,arduino&theme=dark" />
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" height="165"/>
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/C-Programming-A66A3F?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/C++-OOP-38251B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/HTML-Web-CD9A70?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/CSS-Styling-A66A3F?style=for-the-badge"/>
+</p>
 
 ---
 
-<div align="center">
+## 03 / CURRENT LEARNING
 
-[Portfolio](https://YOUR_PORTFOLIO_LINK) · [GitHub](https://github.com/YOUR_USERNAME) · [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN)
+<p align="center">
+  <img src="https://img.shields.io/badge/OBJECT%20ORIENTED%20PROGRAMMING-C++-A66A3F?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+</p>
 
-*Learning through building.*
+Currently working on:
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=100&section=footer" width="100%"/>
+- Classes and Objects
+- Constructors and Destructors
+- Encapsulation
+- Inheritance
+- Polymorphism
+- Problem Solving
 
-</div>
+---
+
+## 04 / MY INTERESTS
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+### Robotics & AI
+
+🤖
+
+Exploring intelligent systems and robotics software.
+
+</td>
+<td width="50%" align="center">
+
+### Cybersecurity
+
+🔐
+
+Interested in ethical hacking and digital security.
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+### Programming
+
+💻
+
+Learning programming concepts and logic building.
+
+</td>
+<td width="50%" align="center">
+
+### Software Development
+
+⚙️
+
+Interested in building useful software projects.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 05 / FEATURED REPOSITORIES
+
+### 01. The Epic C Language Journey
+
+My C programming learning journey and coding practice.
+
+[View Repository →](https://github.com/0x08s/-The-Epic-C-Language-Journey-)
+
+### 02. Object Oriented Programming - C++
+
+Practicing and exploring OOP concepts using C++.
+
+[View Repository →](https://github.com/0x08s/Object-Oriented-Programming-CPP)
+
+### 03. My HTML Journey
+
+Learning HTML and exploring web development.
+
+[View Repository →](https://github.com/0x08s/My-HTML-Journey)
+
+### 04. Modern Web Development
+
+My web development learning and practice repository.
+
+[View Repository →](https://github.com/0x08s/-Modern-Web-Development)
+
+### 05. Web Projects
+
+A collection of web development practice projects.
+
+[View Repository →](https://github.com/0x08s/Web_Projects)
+
+---
+
+## 06 / GITHUB STATISTICS
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=0x08s&show_icons=true&hide_border=true&bg_color=100D0A&title_color=CD9A70&text_color=F1DFCB&icon_color=A66A3F" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0x08s&layout=compact&hide_border=true&bg_color=100D0A&title_color=CD9A70&text_color=F1DFCB" />
+</p>
+
+<p align="center">
+  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=0x08s&hide_border=true&background=100D0A&ring=A66A3F&fire=CD9A70&currStreakLabel=F1DFCB&sideLabels=F1DFCB&dates=CD9A70" />
+</p>
+
+---
+
+## 07 / CONNECT WITH ME
+
+<p align="center">
+  <a href="https://github.com/0x08s">
+    <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-38251B?style=for-the-badge&logo=github&logoColor=F1DFCB"/>
+  </a>
+</p>
+
+<p align="center">
+  <i>“Great things are built through curiosity, consistency and code.”</i>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:100D0A,50:38251B,100:A66A3F&height=110&section=footer"/>
+</p>
 
