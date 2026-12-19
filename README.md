@@ -19,7 +19,7 @@
 
 <p align="center">
   <img
-    src="./luxury-coding-banner.webp"
+    src="blob:https://chatgpt.com/8c2b4c29-c589-494c-8260-ae62e7b9d133"
     width="100%"
     alt="Sawera Muneer - Coding, Cybersecurity and Robotics"
   />
