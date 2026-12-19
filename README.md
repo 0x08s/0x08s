@@ -39,6 +39,13 @@
 </p>
 
 ---
+<p align="center">
+  <img
+    width="100%"
+    src="blob:https://chatgpt.com/23743037-c1ff-4965-bc55-0f15ecc2889e?type=rect&color=0:160A08,35:7A2418,70:E45A27,100:1B100D&height=210&section=header&text=WELCOME%20TO%20MY%20GITHUB&fontSize=38&fontColor=FFF0DF&fontAlignY=40&desc=SAWERA%20MUNEER&descSize=25&descColor=F6B77D&descAlignY=70&animation=fadeIn"
+  />
+</p>
+
 
 <!-- ================= 04. ABOUT ME ================= -->
 
