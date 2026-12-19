@@ -13,6 +13,14 @@
   <i>Learn • Explore • Create • Innovate</i>
 </p>
 
+<!-- =============== FULL CODING IMAGE =============== -->
+
+<p align="center">
+  <img src="./luxury-coding-banner.webp"
+       width="100%"
+       alt="Sawera Muneer Coding and Robotics Banner"/>
+</p>
+
 ---
 
 ## 01. ABOUT ME
@@ -77,31 +85,31 @@ Hello! I'm **Sawera Muneer**, a BS Computer Science student from Pakistan.
 
 ## 05. FEATURED PROJECTS
 
-**01 — The Epic C Language Journey**
+### 01 — The Epic C Language Journey
 
 My C and C++ programming practice journey.
 
 [Explore Project →](https://github.com/0x08s/-The-Epic-C-Language-Journey-)
 
-**02 — Object Oriented Programming C++**
+### 02 — Object Oriented Programming C++
 
 Learning and practicing OOP concepts.
 
 [Explore Project →](https://github.com/0x08s/Object-Oriented-Programming-CPP)
 
-**03 — My HTML Journey**
+### 03 — My HTML Journey
 
 Exploring HTML and web development fundamentals.
 
 [Explore Project →](https://github.com/0x08s/My-HTML-Journey)
 
-**04 — Modern Web Development**
+### 04 — Modern Web Development
 
 My web development learning journey.
 
 [Explore Project →](https://github.com/0x08s/-Modern-Web-Development)
 
-**05 — Web Projects**
+### 05 — Web Projects
 
 My web development practice projects.
 
@@ -156,4 +164,5 @@ My web development practice projects.
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:160A08,50:7A2418,100:E45A27&height=110&section=footer"/>
 </p>
+
 
