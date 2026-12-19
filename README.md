@@ -117,24 +117,6 @@ My C programming learning journey and coding practice.
 
 ---
 
-<!-- 09. CURRENT FOCUS -->
-
-<h2>06 / CURRENT FOCUS</h2>
-
-<p align="center">
-<img src="https://img.shields.io/badge/CURRENTLY_LEARNING-OBJECT_ORIENTED_PROGRAMMING-C87542?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-</p>
-
-**Currently exploring:**
-
-- Classes and Objects
-- Constructors and Destructors
-- Encapsulation
-- Inheritance
-- Polymorphism
-
----
-
 <!-- 10. MY INTERESTS -->
 
 <h2>07 / MY INTERESTS</h2>
