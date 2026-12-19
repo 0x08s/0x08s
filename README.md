@@ -28,6 +28,16 @@
 </p>
 
 
+<p align="center">
+  <img
+    src="./banner.png"
+    alt="Sawera Muneer Coding and Robotics"
+    width="100%"
+  />
+</p>
+
+
+
 <!-- ================= 03. MAIN CODING BANNER ================= -->
 
 <p align="center">
