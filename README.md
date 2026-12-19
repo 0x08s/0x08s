@@ -13,7 +13,7 @@
 <!-- 02. ANIMATED INTRODUCTION -->
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2500&pause=1000&color=E9A16E&center=true&vCenter=true&width=700&height=55&lines=BS+Computer+Science+Student;Currently+Learning+Object+Oriented+Programming;Interested+in+Cybersecurity+%26+Ethical+Hacking;Exploring+Robotics+%26+Artificial+Intelligence"/>
+<img src="https://previews.123rf.com/images/ihorsvetiukha/ihorsvetiukha1712/ihorsvetiukha171200008/90857535-hacking-hacker-cyber-attack-hacked-program-on-matrix-code-background-vector-illustration.jpg" width="50%"/>
 </p>
 
 <p align="center">
