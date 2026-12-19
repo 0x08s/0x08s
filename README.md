@@ -1,180 +1,159 @@
 
-<!-- =============== LUXURY BRONZE HEADER =============== -->
+<!-- =============== HERO SECTION =============== -->
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:100D0A,45:38251B,100:A66A3F&height=210&section=header&text=SAWERA%20MUNEER&fontSize=48&fontColor=F1DFCB&fontAlignY=43&desc=COMPUTER%20SCIENCE%20%7C%20CODE%20%7C%20ROBOTICS&descSize=14&descAlignY=68&animation=fadeIn" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:160A08,35:7A2418,70:E45A27,100:1B100D&height=220&section=header&text=WELCOME%20TO%20MY%20GITHUB&fontSize=38&fontColor=FFF0DF&fontAlignY=40&desc=SAWERA%20MUNEER&descSize=24&descColor=F6B77D&descAlignY=67&animation=fadeIn" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=22&duration=2500&pause=1000&color=CD9A70&center=true&vCenter=true&width=650&height=55&lines=Hello%2C+I+am+Sawera+Muneer;BS+Computer+Science+Student;Exploring+Cybersecurity+%26+Robotics;Currently+Learning+Object+Oriented+Programming" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2500&pause=1000&color=E9A16E&center=true&vCenter=true&width=650&height=50&lines=BS+Computer+Science+Student;Interested+in+Cybersecurity+%26+Robotics;Currently+Learning+OOP;Exploring+Programming+%26+Technology" />
 </p>
 
 <p align="center">
-  <i>Building knowledge, one line of code at a time.</i>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/FOCUS-Programming-A66A3F?style=flat-square"/>
-  <img src="https://img.shields.io/badge/INTEREST-Robotics-38251B?style=flat-square"/>
-  <img src="https://img.shields.io/badge/LEARNING-OOP-CD9A70?style=flat-square"/>
+  <i>Learn • Explore • Create • Innovate</i>
 </p>
 
 ---
 
-## 01 / ABOUT ME
+## 01. ABOUT ME
 
 Hello! I'm **Sawera Muneer**, a BS Computer Science student from Pakistan.
 
-I'm exploring the world of programming, software development and technology.
-
 - 🎓 BS Computer Science Student
-- 💻 Learning C and C++ programming.
-- 🧩 Currently focusing on Object-Oriented Programming.
-- 🤖 Interested in Robotics and Artificial Intelligence.
-- 🔐 Exploring Cybersecurity and Ethical Hacking.
-- 🌱 Always learning and improving my technical knowledge.
+- 💻 Interested in programming and software development.
+- 🔐 Interested in Cybersecurity and Ethical Hacking.
+- 🤖 Passionate about Robotics and Artificial Intelligence.
+- 📚 Currently focusing on Object-Oriented Programming (OOP).
+- 🌱 Continuously improving my programming knowledge.
 
 ---
 
-## 02 / TECHNOLOGIES & TOOLS
+## 02. TECH STACK
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,html,css,git,github,linux,arduino&theme=dark" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/C-Programming-A66A3F?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/C++-OOP-38251B?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/HTML-Web-CD9A70?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/CSS-Styling-A66A3F?style=for-the-badge"/>
+  <img src="https://skillicons.dev/icons?i=cpp,c,html,css,js&theme=dark" />
 </p>
 
 ---
 
-## 03 / CURRENT LEARNING
+## 03. LEARNING PROGRESS
 
 <p align="center">
-  <img src="https://img.shields.io/badge/OBJECT%20ORIENTED%20PROGRAMMING-C++-A66A3F?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML-100%25-E76F35?style=for-the-badge&logo=html5&logoColor=white"/>
 </p>
 
-Currently working on:
+<p align="center">
+  <i>HTML learning progress as provided by me.</i>
+</p>
+
+---
+
+## 04. LANGUAGE DISTRIBUTION BY PROJECT
+
+### C / C++ Learning Repository
+
+| Language | Percentage |
+|---|---:|
+| C++ | 56.7% |
+| C | 43.3% |
+
+### My HTML Journey
+
+| Language | Percentage |
+|---|---:|
+| HTML | 65.7% |
+| CSS | 33.5% |
+| JavaScript | 0.8% |
+
+### Web Projects
+
+| Language | Percentage |
+|---|---:|
+| HTML | 54.5% |
+| JavaScript | 30.2% |
+| CSS | 15.3% |
+
+---
+
+## 05. FEATURED PROJECTS
+
+**01 — The Epic C Language Journey**
+
+My C and C++ programming practice journey.
+
+[Explore Project →](https://github.com/0x08s/-The-Epic-C-Language-Journey-)
+
+**02 — Object Oriented Programming C++**
+
+Learning and practicing OOP concepts.
+
+[Explore Project →](https://github.com/0x08s/Object-Oriented-Programming-CPP)
+
+**03 — My HTML Journey**
+
+Exploring HTML and web development fundamentals.
+
+[Explore Project →](https://github.com/0x08s/My-HTML-Journey)
+
+**04 — Modern Web Development**
+
+My web development learning journey.
+
+[Explore Project →](https://github.com/0x08s/-Modern-Web-Development)
+
+**05 — Web Projects**
+
+My web development practice projects.
+
+[Explore Project →](https://github.com/0x08s/Web_Projects)
+
+---
+
+## 06. CURRENT FOCUS
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Currently_Learning-Object_Oriented_Programming-C87542?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+</p>
 
 - Classes and Objects
 - Constructors and Destructors
-- Encapsulation
 - Inheritance
 - Polymorphism
-- Problem Solving
+- Encapsulation
 
 ---
 
-## 04 / MY INTERESTS
-
-<table>
-<tr>
-<td width="50%" align="center">
-
-### Robotics & AI
-
-🤖
-
-Exploring intelligent systems and robotics software.
-
-</td>
-<td width="50%" align="center">
-
-### Cybersecurity
-
-🔐
-
-Interested in ethical hacking and digital security.
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-
-### Programming
-
-💻
-
-Learning programming concepts and logic building.
-
-</td>
-<td width="50%" align="center">
-
-### Software Development
-
-⚙️
-
-Interested in building useful software projects.
-
-</td>
-</tr>
-</table>
-
----
-
-## 05 / FEATURED REPOSITORIES
-
-### 01. The Epic C Language Journey
-
-My C programming learning journey and coding practice.
-
-[View Repository →](https://github.com/0x08s/-The-Epic-C-Language-Journey-)
-
-### 02. Object Oriented Programming - C++
-
-Practicing and exploring OOP concepts using C++.
-
-[View Repository →](https://github.com/0x08s/Object-Oriented-Programming-CPP)
-
-### 03. My HTML Journey
-
-Learning HTML and exploring web development.
-
-[View Repository →](https://github.com/0x08s/My-HTML-Journey)
-
-### 04. Modern Web Development
-
-My web development learning and practice repository.
-
-[View Repository →](https://github.com/0x08s/-Modern-Web-Development)
-
-### 05. Web Projects
-
-A collection of web development practice projects.
-
-[View Repository →](https://github.com/0x08s/Web_Projects)
-
----
-
-## 06 / GITHUB STATISTICS
+## 07. MY INTERESTS
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=0x08s&show_icons=true&hide_border=true&bg_color=100D0A&title_color=CD9A70&text_color=F1DFCB&icon_color=A66A3F" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0x08s&layout=compact&hide_border=true&bg_color=100D0A&title_color=CD9A70&text_color=F1DFCB" />
-</p>
-
-<p align="center">
-  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=0x08s&hide_border=true&background=100D0A&ring=A66A3F&fire=CD9A70&currStreakLabel=F1DFCB&sideLabels=F1DFCB&dates=CD9A70" />
+  <img src="https://img.shields.io/badge/Cybersecurity-Interested-8B4513?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Robotics-Interested-C87542?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-Interested-AD6540?style=for-the-badge"/>
 </p>
 
 ---
 
-## 07 / CONNECT WITH ME
+## 08. CONNECT WITH ME
 
 <p align="center">
   <a href="https://github.com/0x08s">
-    <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-38251B?style=for-the-badge&logo=github&logoColor=F1DFCB"/>
+    <img src="https://img.shields.io/badge/GITHUB-Visit_My_Profile-1B100D?style=for-the-badge&logo=github&logoColor=F6B77D"/>
   </a>
 </p>
 
 <p align="center">
-  <i>“Great things are built through curiosity, consistency and code.”</i>
+  <a href="https://www.linkedin.com/in/sawera-muneer-9369353a1/">
+    <img src="https://img.shields.io/badge/LINKEDIN-Connect_With_Me-B45A32?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>"Every expert was once a beginner."</i>
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:100D0A,50:38251B,100:A66A3F&height=110&section=footer"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:160A08,50:7A2418,100:E45A27&height=110&section=footer"/>
 </p>
 
