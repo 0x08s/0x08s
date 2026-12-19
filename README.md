@@ -24,7 +24,8 @@
 <!-- Upload banner.png to the ROOT of this repository -->
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/0x08s/0x08s/main/banner.png" alt="Sawera Muneer Coding and Robotics Banner" width="100%" />
+<img src="https://m.media-amazon.com/images/S/pv-target-images/92cc6526f8e1b4d0848e18586edf167fda6e98853ed40f28780eb3ace5f52c08.png" alt="Sawera Muneer Coding and Robotics Banner" width="100%" height="50%" />
+
 </p>
 
 ---
