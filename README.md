@@ -13,7 +13,7 @@
 <!-- 02. ANIMATED INTRODUCTION -->
 
 <p align="center">
-<img src="/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2500&pause=1000&color=E9A16E&center=true&vCenter=true&width=700&height=55&lines=BS+Computer+Science+Student;Currently+Learning+Object+Oriented+Programming;Interested+in+Cybersecurity+%26+Ethical+Hacking;Exploring+Robotics+%26+Artificial+Intelligence"/>
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 <!-- Upload banner.png to the ROOT of this repository -->
 
 <p align="center">
-<img src="https://m.media-amazon.com/images/M/MV5BY2YwNGU0M2EtOWE2NS00OTY4LThmZjQtNGY2NGE3YTMzNjU2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" width="100%" />
+<img src="https://raw.githubusercontent.com/0x08s/0x08s/main/banner.png" alt="Sawera Muneer Coding and Robotics Banner" width="100%" />
 </p>
 
 ---
@@ -114,6 +114,24 @@ My C programming learning journey and coding practice.
 <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-38251B?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
+
+---
+
+<!-- 09. CURRENT FOCUS -->
+
+<h2>06 / CURRENT FOCUS</h2>
+
+<p align="center">
+<img src="https://img.shields.io/badge/CURRENTLY_LEARNING-OBJECT_ORIENTED_PROGRAMMING-C87542?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+</p>
+
+**Currently exploring:**
+
+- Classes and Objects
+- Constructors and Destructors
+- Encapsulation
+- Inheritance
+- Polymorphism
 
 ---
 
