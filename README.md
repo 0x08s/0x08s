@@ -7,7 +7,8 @@
 <!-- 01. WELCOME -->
 
 <p align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:160A08,35:7A2418,70:E45A27,100:1B100D&height=210&section=header&text=WELCOME%20TO%20MY%20GITHUB&fontSize=38&fontColor=FFF0DF&fontAlignY=40&desc=SAWERA%20MUNEER&descSize=25&descColor=F6B77D&descAlignY=70&animation=fadeIn"/>
+  <img src="
+type=rect&color=0:160A08,35:7A2418,70:E45A27,100:1B100D&height=210&section=header&text=WELCOME%20TO%20MY%20GITHUB&fontSize=38&fontColor=FFF0DF&fontAlignY=40&desc=SAWERA%20MUNEER&descSize=25&descColor=F6B77D&descAlignY=70&animation=fadeIn"/>
 </p>
 
 <!-- 02. ANIMATED INTRODUCTION -->
@@ -148,20 +149,40 @@ My C programming learning journey and coding practice.
 
 ---
 
-<!-- 11. GITHUB STATISTICS -->
 
-<h2 align="center">08 / GITHUB STATISTICS</h2>
+<!-- 08 / GITHUB STATISTICS -->
+
+<h2 align="center">08 / MY GITHUB JOURNEY</h2>
 
 <p align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=0x08s&show_icons=true&hide_border=true&bg_color=160A08&title_color=E9A16E&text_color=F8DFC4&icon_color=E45A27" alt="GitHub Statistics"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0x08s&layout=compact&hide_border=true&bg_color=160A08&title_color=E9A16E&text_color=F8DFC4" alt="Most Used Languages"/>
+<img src="https://img.shields.io/badge/HTML-100%25-E76F35?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%2B%2B-Learning-A66A3F?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/OOP-Currently%20Learning-C87542?style=for-the-badge"/>
+</p>
+
+<h3>Programming & Web Development</h3>
+
+- C++ — Programming practice
+- C — Programming fundamentals
+- HTML — Learning target completed
+- CSS — Web development practice
+- JavaScript — Web project practice
+
+<h3>Current Learning Focus</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Current_Focus-Object_Oriented_Programming-AD6540?style=for-the-badge"/>
 </p>
 
 <p align="center">
-<img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=0x08s&hide_border=true&background=160A08&ring=E45A27&fire=E9A16E&currStreakNum=F8DFC4&sideNums=F8DFC4&currStreakLabel=E9A16E&sideLabels=E9A16E&dates=CD9A70" alt="GitHub Contribution Streak"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=0x08s&show_icons=true&hide_border=true&bg_color=160A08&title_color=E9A16E&text_color=F8DFC4&icon_color=E45A27"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0x08s&layout=compact&hide_border=true&bg_color=160A08&title_color=E9A16E&text_color=F8DFC4"/>
 </p>
 
----
+<p align="center">
+<img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=0x08s&hide_border=true&background=160A08&ring=E45A27&fire=E9A16E&currStreakNum=F8DFC4&sideNums=F8DFC4&currStreakLabel=E9A16E&sideLabels=E9A16E&dates=CD9A70"/>
+</p>
+
 
 <!-- 12. CONNECT WITH ME -->
 
