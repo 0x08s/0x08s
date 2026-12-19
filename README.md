@@ -13,7 +13,7 @@
 <!-- 02. ANIMATED INTRODUCTION -->
 
 <p align="center">
-<img src="https://previews.123rf.com/images/ihorsvetiukha/ihorsvetiukha1712/ihorsvetiukha171200008/90857535-hacking-hacker-cyber-attack-hacked-program-on-matrix-code-background-vector-illustration.jpg" width="50%"/>
+<img src="/>
 </p>
 
 <p align="center">
