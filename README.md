@@ -33,7 +33,7 @@
 <p align="center">
   <img
     src="https://raw.githubusercontent.com/0x08s/0x08s/main/banner.png"
-    alt="Sawera Muneer Coding and Robotics"
+    
     width="100%"
   />
 </p>
@@ -48,9 +48,9 @@
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/0x08s/0x08s/main/banner.png"
+    src="blob:https://chatgpt.com/9cd5e31c-d3b2-4273-80e6-93c254939b1b"
     width="100%"
-    alt="Sawera Muneer Coding and Robotics Banner"
+   
   />
 </p>
 
