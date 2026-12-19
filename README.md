@@ -18,6 +18,7 @@
 
 <p align="center">
 <i>Dream • Code • Build • Innovate</i>
+  <imag src="blob:https://chatgpt.com/23805f4f-63a0-42c9-ba92-c139244ef2d0.png"/>
 </p>
 
 <!-- 03. MAIN CODING IMAGE -->
