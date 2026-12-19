@@ -28,13 +28,19 @@
 </p>
 
 
+<!-- MAIN CODING BANNER -->
+
 <p align="center">
   <img
-    src="./banner.png"
+    src="https://raw.githubusercontent.com/0x08s/0x08s/main/banner.png"
     alt="Sawera Muneer Coding and Robotics"
     width="100%"
   />
 </p>
+
+---
+
+
 
 
 
