@@ -24,7 +24,7 @@
 <!-- Upload banner.png to the ROOT of this repository -->
 
 <p align="center">
-<img src="https://images.openai.com/static-rsc-4/o6oV5IStR2coeWGuzQKfBJN55kcFUqiq0ZgBeoaxwCBiTS6g_oSH8-uEJ0EQtFaigEprqtphLeiF-Q3dGM6ivke_MAErKVUr8nbCdmYSXnZpkFuPOa-FuiGw-Ijhr-s5GWwTPg3IC5QX6bJ53ObE4HmEebZVomGDM30-nsxoClx5SzCTlH_n8Hs-M15yRhMC?purpose=fullsize" width="100%" />
+<img src="https://m.media-amazon.com/images/M/MV5BY2YwNGU0M2EtOWE2NS00OTY4LThmZjQtNGY2NGE3YTMzNjU2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" width="100%" />
 </p>
 
 ---
