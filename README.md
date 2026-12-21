@@ -24,7 +24,7 @@
 <!-- Upload banner.png to the ROOT of this repository -->
 
 <p align="center">
-<img src="https://media.istockphoto.com/id/2216731334/photo/a-hand-delicately-types-on-a-laptops-illuminated-keyboard-creating-a-digital-connection.webp?s=1024x1024&w=is&k=20&c=agBSrJWkfB_S0igVOlAVNaEVdj1bqf5Z7S5zL1jFGcM="  width="80%" height="50%" />
+<img src="https://images.unsplash.com/photo-1636586108931-a8b9b8796ba6?q=80&w=1168&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"  width="80%" height="50%" />
 </p>
 
 ---
