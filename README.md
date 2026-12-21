@@ -24,7 +24,7 @@
 <!-- Upload banner.png to the ROOT of this repository -->
 
 <p align="center">
-<img src="https://media.istockphoto.com/id/2240738907/photo/businessman-holding-tablet-with-red-warning-alert-symbol-and-binary-code-background.webp?s=1024x1024&w=is&k=20&c=-lbi3tIGUIjH3-7kPdGiJEbZWeDQJM78h-CX8Cq4iZ8="  width="100%" height="80%" />
+<img src="https://media.istockphoto.com/id/2240738907/photo/businessman-holding-tablet-with-red-warning-alert-symbol-and-binary-code-background.webp?s=1024x1024&w=is&k=20&c=-lbi3tIGUIjH3-7kPdGiJEbZWeDQJM78h-CX8Cq4iZ8="  width="100%" height="60%" />
 </p>
 
 ---
