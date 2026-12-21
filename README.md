@@ -24,7 +24,7 @@
 <!-- Upload banner.png to the ROOT of this repository -->
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/0x08s/0x08s/main/banner.png"  width="100%" />
+<img src="https://media.istockphoto.com/id/2216731334/photo/a-hand-delicately-types-on-a-laptops-illuminated-keyboard-creating-a-digital-connection.webp?s=1024x1024&w=is&k=20&c=agBSrJWkfB_S0igVOlAVNaEVdj1bqf5Z7S5zL1jFGcM="  width="100%" />
 </p>
 
 ---
