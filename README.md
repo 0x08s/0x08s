@@ -23,8 +23,8 @@
 <!-- 03. MAIN CODING IMAGE -->
 <!-- Upload banner.png to the ROOT of this repository -->
 
-<p align="center">
-<img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"  width="100%" height="20%" />
+<!--<p align="center">-->
+<img src="https://images.unsplash.com/photo-1644343262170-e40d72e19a84?q=80&w=1578&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"  width="100%" height="20%" />
 </p>
 
 ---
