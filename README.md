@@ -24,7 +24,7 @@
 <!-- Upload banner.png to the ROOT of this repository -->
 
 <!--<p align="center">-->
-<img src="https://images.unsplash.com/photo-1644343262170-e40d72e19a84?q=80&w=1578&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"  width="100%" height="20%" />
+<img src="https://images.unsplash.com/photo-1644343262170-e40d72e19a84?q=80&w=1578&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"  width="50%" height="20%" />
 </p>
 
 ---
